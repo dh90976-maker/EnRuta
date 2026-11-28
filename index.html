@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EnRuta - Plataforma de Domicilios Inteligente.">
+
+    <title>Inicio de sesión | EnRuta</title>
+
+    <link rel="stylesheet" href="vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body class="pagina-acceso">
+
+    <a href="#contenido-principal" class="salto-contenido">
+        Ir al contenido principal
+    </a>
+
+    <div class="contenedor-acceso">
+
+        <!-- Panel de identidad corporativa -->
+        <header class="panel-marca">
+
+            <div class="contenido-marca">
+
+                <div class="contenedor-logo">
+                    <img
+                        src="img/logo-enruta.png"
+                        alt="EnRuta, Plataforma de Domicilios Inteligente"
+                        class="logo-enruta"
+                    >
+                </div>
+
+                <div class="linea-decorativa" aria-hidden="true"></div>
+
+                <p class="lema">
+                    Cada pedido,
+                    <span>una mejor ruta.</span>
+                </p>
+
+                <p class="descripcion-marca">
+                    Plataforma de gestión de domicilios
+                    y logística de última milla.
+                </p>
+
+                <ul class="beneficios-marca">
+                    <li>Gestión de pedidos</li>
+                    <li>Seguimiento de entregas</li>
+                    <li>Acceso según tu rol</li>
+                </ul>
+
+            </div>
+
+            <p class="pie-marca">
+                ENRUTA &copy; 2026
+            </p>
+
+        </header>
+
+        <!-- Panel principal de acceso -->
+        <main id="contenido-principal" class="panel-acceso">
+
+            <section class="tarjeta-acceso" aria-labelledby="titulo-acceso">
+
+                <p class="etiqueta-acceso">
+                    ACCESO AL SISTEMA
+                </p>
+
+                <h1 id="titulo-acceso">
+                    Iniciar sesión
+                </h1>
+
+                <p class="bienvenida">
+                    Bienvenido a EnRuta. Ingresa tus datos para continuar.
+                </p>
+
+                <form method="get" action="cliente/panel.html">
+
+                    <!-- Correo electrónico -->
+                    <div class="grupo-campo">
+
+                        <label for="correo">
+                            Correo electrónico
+                        </label>
+
+                        <div class="campo-icono">
+
+                            <svg class="icono-campo"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.7"
+                                aria-hidden="true">
+                                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                                <path d="m3 6 9 7 9-7"/>
+                            </svg>
+
+                            <input
+                                type="email"
+                                id="correo"
+                                class="form-control"
+                                placeholder="correo@ejemplo.com"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+                    <!-- Contraseña -->
+                    <div class="grupo-campo">
+
+                        <label for="contrasena">
+                            Contraseña
+                        </label>
+
+                        <div class="campo-icono">
+
+                            <svg class="icono-campo"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.7"
+                                aria-hidden="true">
+                                <rect x="5" y="10" width="14" height="11" rx="2"/>
+                                <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+                                <path d="M12 14v3"/>
+                            </svg>
+
+                            <input
+                                type="password"
+                                id="contrasena"
+                                class="form-control"
+                                placeholder="Ingresa tu contraseña"
+                                autocomplete="current-password"
+                                required
+                            >
+
+                        </div>
+
+                    </div>
+
+                    <div class="enlace-recuperacion">
+                        <a href="acceso/recuperar-contrasena.html">
+                            ¿Olvidaste tu contraseña?
+                        </a>
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="boton-principal"
+                        aria-describedby="aviso-prototipo"
+                    >
+                        Iniciar sesión
+
+                        <svg viewBox="0 0 24 24"
+                            width="19"
+                            height="19"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            aria-hidden="true">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+
+                    </button>
+
+                </form>
+
+                <p class="enlace-registro">
+                    ¿No tienes una cuenta?
+                    <a href="acceso/registro.html">Regístrate</a>
+                </p>
+
+                <nav aria-labelledby="titulo-roles">
+
+                    <div class="separador">
+                        <h2 id="titulo-roles">Explorar como</h2>
+                    </div>
+
+                    <div class="roles-acceso">
+
+                        <a href="cliente/panel.html" class="boton-rol">
+
+                            <svg viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.7"
+                                aria-hidden="true">
+                                <circle cx="12" cy="7" r="4"/>
+                                <path d="M4 21v-2a8 8 0 0 1 16 0v2"/>
+                            </svg>
+
+                            Cliente
+                        </a>
+
+                        <a href="empleado/panel.html" class="boton-rol">
+
+                            <svg viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.7"
+                                aria-hidden="true">
+                                <rect x="3" y="7" width="18" height="14" rx="2"/>
+                                <path d="M8 7V4h8v3M3 12h18"/>
+                            </svg>
+
+                            Empleado
+                        </a>
+
+                        <a href="domiciliario/panel.html" class="boton-rol">
+
+                            <svg viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.7"
+                                aria-hidden="true">
+                                <rect x="2" y="5" width="13" height="13" rx="1"/>
+                                <path d="M15 9h4l3 4v5h-7"/>
+                                <circle cx="6" cy="19" r="2" fill="white"/>
+                                <circle cx="18" cy="19" r="2" fill="white"/>
+                            </svg>
+
+                            Domiciliario
+                        </a>
+
+                        <a href="administrador/panel.html" class="boton-rol">
+
+                            <svg viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.7"
+                                aria-hidden="true">
+                                <path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6z"/>
+                                <path d="m8 12 3 3 5-6"/>
+                            </svg>
+
+                            Administrador
+                        </a>
+
+                    </div>
+
+                </nav>
+
+                <footer class="pie-acceso">
+
+                    <p id="aviso-prototipo">
+                        Entorno de demostración.
+                        Autenticación pendiente de implementación.
+                    </p>
+
+                    <a href="acceso/errores.html">
+                        Consultar demostración de errores
+                    </a>
+
+                </footer>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
