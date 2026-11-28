@@ -1,0 +1,216 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Recuperación de contraseña en EnRuta.">
+
+    <title>Recuperar contraseña | EnRuta</title>
+
+    <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body class="pagina-acceso pagina-recuperacion">
+
+    <a href="#contenido-principal" class="salto-contenido">
+        Ir al contenido principal
+    </a>
+
+    <div class="contenedor-acceso">
+
+        <!-- Identidad corporativa -->
+        <header class="panel-marca">
+
+            <div class="contenido-marca">
+
+                <div class="contenedor-logo">
+                    <img
+                        src="../img/logo-enruta.png"
+                        alt="EnRuta, Plataforma de Domicilios Inteligente"
+                        class="logo-enruta"
+                    >
+                </div>
+
+                <div class="linea-decorativa" aria-hidden="true"></div>
+
+                <p class="lema">
+                    Cada pedido,
+                    <span>una mejor ruta.</span>
+                </p>
+
+                <p class="descripcion-marca">
+                    Recupera el acceso a tu cuenta y continúa
+                    disfrutando de los servicios de EnRuta.
+                </p>
+
+                <ul class="beneficios-marca">
+                    <li>Protección de tu información</li>
+                    <li>Recuperación de acceso</li>
+                    <li>Gestión de tu cuenta</li>
+                </ul>
+
+            </div>
+
+            <p class="pie-marca">
+                ENRUTA &copy; 2026
+            </p>
+
+        </header>
+
+        <!-- Formulario de recuperación -->
+        <main id="contenido-principal" class="panel-acceso">
+
+            <section class="tarjeta-acceso tarjeta-recuperacion"
+                aria-labelledby="titulo-recuperacion">
+
+                <a href="../index.html" class="enlace-volver">
+
+                    <svg viewBox="0 0 24 24"
+                        width="18"
+                        height="18"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        aria-hidden="true">
+                        <path d="M19 12H5m7 7-7-7 7-7"/>
+                    </svg>
+
+                    Volver al inicio
+
+                </a>
+
+                <div class="icono-destacado" aria-hidden="true">
+
+                    <svg viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="8" cy="15" r="5"/>
+                        <path d="m11.5 11.5 8-8 3 3-3 3-2-2-3 3"/>
+                    </svg>
+
+                </div>
+
+                <p class="etiqueta-acceso">
+                    SEGURIDAD DE LA CUENTA
+                </p>
+
+                <h1 id="titulo-recuperacion">
+                    Recupera tu contraseña
+                </h1>
+
+                <p class="bienvenida">
+                    Ingresa el correo electrónico asociado a tu cuenta
+                    para solicitar un enlace de recuperación.
+                </p>
+
+                <form method="get" action="../index.html">
+
+                    <div class="grupo-campo">
+
+                        <label for="correo">
+                            Correo electrónico
+                        </label>
+
+                        <div class="campo-icono">
+
+                            <svg class="icono-campo"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.7"
+                                aria-hidden="true">
+                                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                                <path d="m3 6 9 7 9-7"/>
+                            </svg>
+
+                            <input
+                                type="email"
+                                id="correo"
+                                class="form-control"
+                                placeholder="correo@ejemplo.com"
+                                autocomplete="email"
+                                required
+                            >
+
+                        </div>
+
+                        <small class="ayuda-campo">
+                            Utiliza el correo con el que registraste tu cuenta.
+                        </small>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="boton-principal"
+                        aria-describedby="aviso-recuperacion"
+                    >
+                        Enviar enlace
+
+                        <svg viewBox="0 0 24 24"
+                            width="20"
+                            height="20"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                            aria-hidden="true">
+                            <path d="m22 2-7 20-4-9-9-4 20-7Z"/>
+                            <path d="M22 2 11 13"/>
+                        </svg>
+
+                    </button>
+
+                </form>
+
+                <!-- Información de ayuda -->
+                <div class="aviso-privacidad">
+
+                    <svg viewBox="0 0 24 24"
+                        width="23"
+                        height="23"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.7"
+                        aria-hidden="true">
+                        <circle cx="12" cy="12" r="9"/>
+                        <path d="M12 11v6M12 7v1"/>
+                    </svg>
+
+                    <div>
+                        <strong>Ten en cuenta</strong>
+
+                        <p>
+                            Cuando el servicio esté habilitado,
+                            podrás consultar tu bandeja de entrada
+                            y la carpeta de correo no deseado.
+                        </p>
+                    </div>
+
+                </div>
+
+                <p class="enlace-registro">
+                    ¿Recordaste tu contraseña?
+                    <a href="../index.html">Iniciar sesión</a>
+                </p>
+
+                <footer class="pie-acceso">
+                    <p id="aviso-recuperacion">
+                        Entorno de demostración.
+                        Envío de correo pendiente de implementación.
+                    </p>
+                </footer>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

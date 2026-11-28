@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Registro de usuarios en EnRuta.">
+
+    <title>Registro de usuario | EnRuta</title>
+
+    <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body class="pagina-acceso pagina-registro">
+
+    <a href="#contenido-principal" class="salto-contenido">
+        Ir al contenido principal
+    </a>
+
+    <div class="contenedor-acceso">
+
+        <!-- Identidad corporativa -->
+        <header class="panel-marca">
+
+            <div class="contenido-marca">
+
+                <div class="contenedor-logo">
+                    <img
+                        src="../img/logo-enruta.png"
+                        alt="EnRuta, Plataforma de Domicilios Inteligente"
+                        class="logo-enruta"
+                    >
+                </div>
+
+                <div class="linea-decorativa" aria-hidden="true"></div>
+
+                <p class="lema">
+                    Cada pedido,
+                    <span>una mejor ruta.</span>
+                </p>
+
+                <p class="descripcion-marca">
+                    Gestiona tus domicilios desde un solo lugar.
+                </p>
+
+                <ul class="beneficios-marca">
+                    <li>Consulta nuestro catálogo</li>
+                    <li>Realiza tus pedidos</li>
+                    <li>Consulta el estado de tus entregas</li>
+                </ul>
+
+            </div>
+
+            <p class="pie-marca">
+                ENRUTA &copy; 2026
+            </p>
+
+        </header>
+
+        <!-- Formulario de registro -->
+        <main id="contenido-principal" class="panel-acceso">
+
+            <section class="tarjeta-acceso tarjeta-registro"
+                aria-labelledby="titulo-registro">
+
+                <a href="../index.html" class="enlace-volver">
+                    <svg viewBox="0 0 24 24"
+                        width="18"
+                        height="18"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        aria-hidden="true">
+                        <path d="M19 12H5m7 7-7-7 7-7"/>
+                    </svg>
+                    Volver al inicio
+                </a>
+
+                <p class="etiqueta-acceso">
+                    REGISTRO DE USUARIO
+                </p>
+
+                <h1 id="titulo-registro">
+                    Crea tu cuenta
+                </h1>
+
+                <p class="bienvenida">
+                    Completa tus datos y comienza a disfrutar
+                    de los servicios de EnRuta.
+                </p>
+
+                <p class="campos-obligatorios">
+                    Todos los campos son obligatorios.
+                </p>
+
+                <form method="get" action="../index.html">
+
+                    <div class="formulario-registro">
+
+                        <!-- Nombres -->
+                        <div class="grupo-campo">
+                            <label for="nombres">Nombres</label>
+
+                            <input
+                                type="text"
+                                id="nombres"
+                                class="form-control"
+                                placeholder="Ingresa tus nombres"
+                                autocomplete="given-name"
+                                maxlength="60"
+                                required
+                            >
+                        </div>
+
+                        <!-- Apellidos -->
+                        <div class="grupo-campo">
+                            <label for="apellidos">Apellidos</label>
+
+                            <input
+                                type="text"
+                                id="apellidos"
+                                class="form-control"
+                                placeholder="Ingresa tus apellidos"
+                                autocomplete="family-name"
+                                maxlength="60"
+                                required
+                            >
+                        </div>
+
+                        <!-- Identificación -->
+                        <div class="grupo-campo">
+                            <label for="identificacion">
+                                Identificación
+                            </label>
+
+                            <input
+                                type="text"
+                                id="identificacion"
+                                class="form-control"
+                                placeholder="Número de documento"
+                                inputmode="numeric"
+                                pattern="[0-9]+"
+                                required
+                            >
+                        </div>
+
+                        <!-- Fecha de nacimiento -->
+                        <div class="grupo-campo">
+                            <label for="fecha-nacimiento">
+                                Fecha de nacimiento
+                            </label>
+
+                            <input
+                                type="date"
+                                id="fecha-nacimiento"
+                                class="form-control"
+                                autocomplete="bday"
+                                required
+                            >
+                        </div>
+
+                        <!-- Correo electrónico -->
+                        <div class="grupo-campo">
+                            <label for="correo">
+                                Correo electrónico
+                            </label>
+
+                            <input
+                                type="email"
+                                id="correo"
+                                class="form-control"
+                                placeholder="correo@ejemplo.com"
+                                autocomplete="email"
+                                required
+                            >
+                        </div>
+
+                        <!-- Contraseña -->
+                        <div class="grupo-campo">
+                            <label for="contrasena">
+                                Contraseña
+                            </label>
+
+                            <input
+                                type="password"
+                                id="contrasena"
+                                class="form-control"
+                                placeholder="Crea tu contraseña"
+                                autocomplete="new-password"
+                                minlength="8"
+                                aria-describedby="ayuda-contrasena"
+                                required
+                            >
+
+                            <small id="ayuda-contrasena"
+                                class="ayuda-campo">
+                                Mínimo 8 caracteres.
+                            </small>
+                        </div>
+
+                    </div>
+
+                    <!-- Aviso de privacidad -->
+                    <div class="aviso-privacidad">
+
+                        <svg viewBox="0 0 24 24"
+                            width="23"
+                            height="23"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                            aria-hidden="true">
+                            <path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6z"/>
+                            <path d="m8 12 3 3 5-6"/>
+                        </svg>
+
+                        <div>
+                            <strong>Protección de datos personales</strong>
+
+                            <p>
+                                Esta pantalla es una demostración.
+                                No ingreses información personal real.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <button
+                        type="submit"
+                        class="boton-principal"
+                        aria-describedby="aviso-registro"
+                    >
+                        Crear cuenta
+
+                        <svg viewBox="0 0 24 24"
+                            width="20"
+                            height="20"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2"
+                            aria-hidden="true">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+
+                    </button>
+
+                </form>
+
+                <p class="enlace-registro">
+                    ¿Ya tienes una cuenta?
+                    <a href="../index.html">Iniciar sesión</a>
+                </p>
+
+                <footer class="pie-acceso">
+                    <p id="aviso-registro">
+                        Entorno de demostración.
+                        Registro pendiente de implementación.
+                    </p>
+                </footer>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

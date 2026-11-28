@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Notificación de errores en EnRuta.">
+
+    <title>Notificación de errores | EnRuta</title>
+
+    <link rel="stylesheet" href="../vendor/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/estilos.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+</head>
+
+<body class="pagina-acceso pagina-error">
+
+    <a href="#contenido-principal" class="salto-contenido">
+        Ir al contenido principal
+    </a>
+
+    <div class="contenedor-acceso">
+
+        <!-- Identidad corporativa -->
+        <header class="panel-marca">
+
+            <div class="contenido-marca">
+
+                <div class="contenedor-logo">
+                    <img
+                        src="../img/logo-enruta.png"
+                        alt="EnRuta, Plataforma de Domicilios Inteligente"
+                        class="logo-enruta"
+                    >
+                </div>
+
+                <div class="linea-decorativa" aria-hidden="true"></div>
+
+                <p class="lema">
+                    Cada pedido,
+                    <span>una mejor ruta.</span>
+                </p>
+
+                <p class="descripcion-marca">
+                    Estamos comprometidos con brindarte
+                    una experiencia clara, segura y confiable.
+                </p>
+
+                <ul class="beneficios-marca">
+                    <li>Información clara</li>
+                    <li>Orientación al usuario</li>
+                    <li>Protección de tu cuenta</li>
+                </ul>
+
+            </div>
+
+            <p class="pie-marca">
+                ENRUTA &copy; 2026
+            </p>
+
+        </header>
+
+        <!-- Notificación de error -->
+        <main id="contenido-principal" class="panel-acceso">
+
+            <section class="tarjeta-acceso tarjeta-error"
+                aria-labelledby="titulo-error">
+
+                <p class="etiqueta-acceso etiqueta-error">
+                    NOTIFICACIÓN DEL SISTEMA
+                </p>
+
+                <div class="icono-error" aria-hidden="true">
+
+                    <svg viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round">
+                        <path d="M12 6v7"/>
+                        <circle cx="12" cy="17" r="0.8"
+                            fill="currentColor"/>
+                    </svg>
+
+                </div>
+
+                <h1 id="titulo-error">
+                    No pudimos continuar
+                </h1>
+
+                <p class="bienvenida descripcion-error">
+                    No fue posible completar la operación.
+                    Revisa la información ingresada e inténtalo nuevamente.
+                </p>
+
+                <!-- Posibles causas del error -->
+                <div class="detalle-error">
+
+                    <h2>¿Qué pudo suceder?</h2>
+
+                    <ul>
+                        <li>Hay campos obligatorios sin completar.</li>
+                        <li>El formato de algún dato no es correcto.</li>
+                        <li>El correo o la contraseña pueden ser incorrectos.</li>
+                    </ul>
+
+                </div>
+
+                <a href="../index.html" class="boton-principal">
+
+                    <svg viewBox="0 0 24 24"
+                        width="20"
+                        height="20"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        aria-hidden="true">
+                        <path d="M19 12H5m7 7-7-7 7-7"/>
+                    </svg>
+
+                    Volver a intentar
+
+                </a>
+
+                <p class="enlace-registro">
+                    ¿Tienes problemas con tu contraseña?
+                    <a href="recuperar-contrasena.html">
+                        Recuperar acceso
+                    </a>
+                </p>
+
+                <footer class="pie-acceso">
+                    <p>
+                        Ejemplo visual de una notificación de error.
+                        No corresponde a una operación real.
+                    </p>
+                </footer>
+
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
