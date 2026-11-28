@@ -346,3 +346,7 @@
 @media (prefers-reduced-motion: no-preference) {
     main { animation: aparecer 0.35s ease-out; }
 }
+
+/* Video del recorrido */
+.recorrido { margin: 32px 0; }
+.recorrido video { width: 100%; max-width: 800px; height: auto; border-radius: 12px; border: 1px solid #CBD5E1; background: #0B192C; }
